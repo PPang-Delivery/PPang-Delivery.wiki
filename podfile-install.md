@@ -9,3 +9,7 @@ NMFClientId
 
 value
 pr5uugyelf
+
+bundle id
+junyoo.bboomFiveMapTest
+
