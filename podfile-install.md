@@ -4,12 +4,3 @@ https://github.com/navermaps/ios-map-sdk
 
 ---
 
-key
-NMFClientId
-
-value
-pr5uugyelf
-
-bundle id
-junyoo.bboomFiveMapTest
-
